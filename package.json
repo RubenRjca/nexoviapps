@@ -1,0 +1,27 @@
+{
+  "name": "nexovia-apps",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Nexovia Apps — Plataforma de tiendas virtuales y Web Apps (PWA) autoadaptables conectadas a dropshipping en Venezuela.",
+  "scripts": {
+    "dev": "node scripts/restore-assets.mjs && vite",
+    "build": "node scripts/restore-assets.mjs && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@fontsource/plus-jakarta-sans": "^5.3.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "jpeg-js": "^0.4.4",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.11"
+  }
+}

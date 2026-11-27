@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="nxPurple" x1="28" y1="220" x2="180" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="55%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="nxGold" x1="88" y1="224" x2="218" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#FDE047"/>
+    </linearGradient>
+    <linearGradient id="nxBottom" x1="76" y1="214" x2="206" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="55%" stop-color="#D99B78"/>
+      <stop offset="100%" stop-color="#FACC15"/>
+    </linearGradient>
+    <radialGradient id="nxOrb" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="42%" stop-color="#D88AB8"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </radialGradient>
+    <filter id="nxGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer rounded frame: purple left + top -->
+  <path
+    d="M 74 214 H 66 C 48 214 38 204 38 186 V 66 C 38 48 48 38 66 38 H 176"
+    stroke="url(#nxPurple)"
+    stroke-width="15"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Subtle diagonal cut accent on bottom-left -->
+  <path
+    d="M 80 221 L 91 206"
+    stroke="#3B2E5A"
+    stroke-width="9"
+    stroke-linecap="butt"
+  />
+
+  <!-- Outer rounded frame: purple-to-gold bottom + gold right -->
+  <path
+    d="M 94 214 H 184 C 202 214 212 204 212 186 V 100"
+    stroke="url(#nxBottom)"
+    stroke-width="15"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Upper electric purple pulse/growth bolt -->
+  <path
+    d="M 46 206 L 120 96 L 135 125 L 185 68 L 136 144 L 118 118 L 62 206 Z"
+    fill="url(#nxPurple)"
+  />
+
+  <!-- Lower radiant gold lightning-growth arrow -->
+  <path
+    d="M 75 198 L 122 134 L 139 156 L 201 64 L 213 73 L 141 180 L 121 155 L 75 198 Z"
+    fill="url(#nxGold)"
+  />
+
+  <!-- Glowing top-right node orb -->
+  <circle cx="209" cy="54" r="22" fill="#A855F7" opacity="0.32" filter="url(#nxGlow)"/>
+  <circle cx="209" cy="54" r="15.5" fill="url(#nxOrb)" filter="url(#nxGlow)"/>
+</svg>

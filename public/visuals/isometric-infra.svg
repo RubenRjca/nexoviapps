@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 620" fill="none">
+  <defs>
+    <radialGradient id="isoAura" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#7E22CE" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#060B19" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beamP" x1="320" y1="120" x2="320" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B1D6E"/>
+      <stop offset="100%" stop-color="#131B3A"/>
+    </linearGradient>
+    <linearGradient id="cubeGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#78350F" stop-opacity="0.6"/>
+    </linearGradient>
+    <filter id="isoGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <circle cx="320" cy="310" r="280" fill="url(#isoAura)"/>
+
+  <!-- Circuit board isometric pathways -->
+  <g stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left-top to center (Smartphone) -->
+    <path d="M 136 254 L 190 284 L 222 284 L 254 304" stroke="#FACC15" stroke-opacity="0.75"/>
+    <path d="M 122 266 L 178 298 L 218 298 L 248 318" stroke="#A855F7" stroke-opacity="0.75"/>
+    <!-- Right-top to center (Tablet) -->
+    <path d="M 504 254 L 450 284 L 418 284 L 386 304" stroke="#FACC15" stroke-opacity="0.75"/>
+    <path d="M 518 266 L 462 298 L 422 298 L 392 318" stroke="#A855F7" stroke-opacity="0.75"/>
+    <!-- Left-bottom to center (Desktop PC / TV) -->
+    <path d="M 208 470 L 256 442 L 256 410 L 288 392" stroke="#A855F7" stroke-opacity="0.85"/>
+    <path d="M 224 480 L 274 450 L 274 416 L 304 398" stroke="#C084FC" stroke-opacity="0.6"/>
+    <!-- Right-bottom to center (Logistics Warehouse Cube) -->
+    <path d="M 432 470 L 384 442 L 384 410 L 352 392" stroke="#FACC15" stroke-opacity="0.85"/>
+    <path d="M 416 480 L 366 450 L 366 416 L 336 398" stroke="#A855F7" stroke-opacity="0.65"/>
+  </g>
+
+  <!-- Central Isometric Base Platform -->
+  <polygon points="320,256 476,342 320,428 164,342" fill="#0B132B" stroke="#A855F7" stroke-opacity="0.75" stroke-width="2"/>
+  <polygon points="164,342 320,428 320,444 164,358" fill="#091026" stroke="#A855F7" stroke-opacity="0.4"/>
+  <polygon points="476,342 320,428 320,444 476,358" fill="#070D20" stroke="#FACC15" stroke-opacity="0.4"/>
+
+  <!-- Central Cluster Server Cubes -->
+  <!-- Back-center main tall cube -->
+  <g transform="translate(320, 272)">
+    <polygon points="0,-48 52,-20 0,8 -52,-20" fill="url(#cubeTop)" stroke="#C084FC" stroke-width="1.8"/>
+    <polygon points="-52,-20 0,8 0,74 -52,46" fill="#0E1635" stroke="#A855F7" stroke-opacity="0.7"/>
+    <polygon points="52,-20 0,8 0,74 52,46" fill="#0A1028" stroke="#A855F7" stroke-opacity="0.5"/>
+  </g>
+  <!-- Front-left cube -->
+  <g transform="translate(260, 326)">
+    <polygon points="0,-24 38,-4 0,16 -38,-4" fill="url(#cubeTop)" stroke="#A855F7" stroke-width="1.6"/>
+    <polygon points="-38,-4 0,16 0,56 -38,36" fill="#0D1533" stroke="#A855F7" stroke-opacity="0.6"/>
+    <polygon points="38,-4 0,16 0,56 38,36" fill="#080F24" stroke="#C084FC" stroke-opacity="0.4"/>
+  </g>
+  <!-- Front-right cube -->
+  <g transform="translate(380, 326)">
+    <polygon points="0,-24 38,-4 0,16 -38,-4" fill="url(#cubeTop)" stroke="#A855F7" stroke-width="1.6"/>
+    <polygon points="-38,-4 0,16 0,56 -38,36" fill="#0D1533" stroke="#A855F7" stroke-opacity="0.6"/>
+    <polygon points="38,-4 0,16 0,56 38,36" fill="#080F24" stroke="#FACC15" stroke-opacity="0.45"/>
+  </g>
+  <!-- Front-center hero cube -->
+  <g transform="translate(320, 356)">
+    <polygon points="0,-26 42,-4 0,18 -42,-4" fill="url(#cubeTop)" stroke="#FACC15" stroke-opacity="0.8" stroke-width="1.8"/>
+    <polygon points="-42,-4 0,18 0,64 -42,42" fill="#10183B" stroke="#C084FC" stroke-opacity="0.8"/>
+    <polygon points="42,-4 0,18 0,64 42,42" fill="#0A1029" stroke="#FACC15" stroke-opacity="0.6"/>
+  </g>
+
+  <!-- Vertical Light Beams to Cloud -->
+  <line x1="320" y1="126" x2="320" y2="250" stroke="url(#beamP)" stroke-width="4" filter="url(#isoGlow)"/>
+  <line x1="306" y1="138" x2="306" y2="254" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1.4"/>
+  <line x1="334" y1="138" x2="334" y2="254" stroke="#FACC15" stroke-opacity="0.45" stroke-width="1.4"/>
+
+  <!-- Floating Glowing Cloud Node -->
+  <g transform="translate(242, 46)" filter="url(#isoGlow)">
+    <path
+      d="M 38 92 H 126 C 146 92 160 79 160 61 C 160 45 148 32 132 30 C 127 12 110 0 90 0 C 66 0 47 17 44 39 C 24 41 10 55 10 73 C 10 85 22 92 38 92 Z"
+      fill="#17143A"
+      fill-opacity="0.92"
+      stroke="#C084FC"
+      stroke-width="2.4"
+    />
+    <circle cx="78" cy="86" r="7" fill="#FACC15"/>
+  </g>
+
+  <!-- Satellite 1 (Top-Left): Smartphone Node -->
+  <g transform="translate(106, 232)">
+    <polygon points="0,-24 52,4 0,32 -52,4" fill="#0B132B" stroke="#A855F7" stroke-opacity="0.6" stroke-width="1.6"/>
+    <rect x="-18" y="-76" width="36" height="68" rx="8" fill="#111936" stroke="#C084FC" stroke-width="2"/>
+    <rect x="-13" y="-68" width="26" height="52" rx="4" fill="#A855F7" fill-opacity="0.22"/>
+    <circle cx="0" cy="-42" r="7" fill="#FACC15" fill-opacity="0.85"/>
+  </g>
+
+  <!-- Satellite 2 (Top-Right): Tablet Node -->
+  <g transform="translate(534, 232)">
+    <polygon points="0,-24 52,4 0,32 -52,4" fill="#0B132B" stroke="#FACC15" stroke-opacity="0.6" stroke-width="1.6"/>
+    <rect x="-32" y="-74" width="64" height="58" rx="8" fill="#111936" stroke="#C084FC" stroke-width="2"/>
+    <rect x="-26" y="-68" width="52" height="44" rx="4" fill="#A855F7" fill-opacity="0.2"/>
+    <line x1="-18" y1="-34" x2="16" y2="-54" stroke="#FACC15" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Satellite 3 (Bottom-Left): PC / Smart TV Node -->
+  <g transform="translate(148, 492)">
+    <polygon points="0,-32 68,4 0,40 -68,4" fill="#0B132B" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.6"/>
+    <rect x="-46" y="-82" width="92" height="60" rx="8" fill="#111936" stroke="#C084FC" stroke-width="2"/>
+    <rect x="-39" y="-75" width="78" height="46" rx="4" fill="#A855F7" fill-opacity="0.22"/>
+    <path d="M -10 -22 L 10 -22 L 16 -8 L -16 -8 Z" fill="#334155"/>
+    <circle cx="0" cy="-52" r="10" fill="#A855F7" fill-opacity="0.5" stroke="#FACC15" stroke-width="1.5"/>
+  </g>
+
+  <!-- Satellite 4 (Bottom-Right): Golden Dropshipping Logistics Hub -->
+  <g transform="translate(492, 492)">
+    <polygon points="0,-32 68,4 0,40 -68,4" fill="#0B132B" stroke="#FACC15" stroke-opacity="0.7" stroke-width="1.6"/>
+    <g transform="translate(0, -40)" filter="url(#isoGlow)">
+      <polygon points="0,-32 44,-8 0,16 -44,-8" fill="url(#cubeGold)" stroke="#FACC15" stroke-width="2"/>
+      <polygon points="-44,-8 0,16 0,56 -44,32" fill="#1B1626" stroke="#FACC15" stroke-opacity="0.8"/>
+      <polygon points="44,-8 0,16 0,56 44,32" fill="#121024" stroke="#F59E0B" stroke-opacity="0.7"/>
+    </g>
+  </g>
+</svg>
